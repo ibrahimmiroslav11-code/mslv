@@ -1,0 +1,135 @@
+:root {
+    --warna-utama: #6b3e26;
+    --warna-sekunder: #F5A04A;
+    --warna-background: #fff6eb;
+    --warna-teks: #000000;
+    --warna-garis: #ffffff;
+    --font-judul: "Poppins", "Avenir Next", "Segoe UI", Arial, sans-serif;
+    --font-isi: "Inter", "Helvetica Neue", "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    background-color: var(--warna-background);
+    color: var(--warna-teks);
+    font-family: var(--font-isi);
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+h1,h2, h3 {
+    font-family: var(--font-judul);
+    color: var(--warna-utama);
+    line-height: 1.2;
+}
+
+h1 { 
+    font-size: 2.5rem;
+}
+h2 {
+    font-size: 2rem;
+}
+h3 {
+    font-size: 1.5rem;}   
+
+a {
+    color: var(--warna-utama);
+}
+
+#testimoni {
+    font-style: italic;
+}
+
+header {
+    background-color: var(--warna-utama);
+    color: var(--warna-garis);
+    padding: 1rem;
+}
+
+header a {
+    color: var(--warna-garis);
+    text-decoration: none;
+    margin-right: 1rem;
+}
+
+footer {
+    background-color: var(--warna-utama);
+    color: var(--warna-garis);
+    padding: 1rem;
+    margin-top: 0;
+    width: 100%;
+}
+
+footer a {
+    color: var(--warna-sekunder);
+    text-decoration: none;
+    margin-right: 1rem;
+}
+
+nav a {
+    color: var(--warna-garis);
+    font-weight: bold;
+    text-decoration: none;
+    margin-right: 1rem;
+}
+
+main ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+main ol {
+    list-style-type: decimal;
+    padding-left: 1.5rem;
+}
+
+main li {
+    margin-bottom: 0.5rem;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 1rem;
+}
+
+caption {
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+}
+
+th, td {
+    border: 1px solid var(--warna-utama);
+    padding: 0.5rem;
+    text-align: left;
+}
+
+thead th {
+    background-color: var(--warna-utama);
+    color: var(--warna-garis);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+header img {
+    max-width: 150px;
+    height: auto;
+}
+
+figure {
+    margin: 0;
+    text-align: center;
+}
+
+figure img {
+    max-width: 100%;
+    height: auto;
+}
+
+figcaption {
+    font-size: 0.9rem;
+    color: var(--warna-teks);
+    font-weight: normal;
+}

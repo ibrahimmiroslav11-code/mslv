@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Top Up Diamond Termurah</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <img src="img/logo.png" alt="Logo" class="logo" width="200">
+        <nav>
+                <a href="index.html">Home</a>
+                <a href="product.html">Products</a>
+                <a href="contact.html">Contact</a>
+        </nav>
+    </header> 
+
+    <main>
+        <h1>Kontak Kami</h1>
+        <p>Kalau ada yang ingin ditanyakan, silakan hubungi kami!</p>
+
+        <section>
+            <h2>Kontak Kami</h2>
+            <p>Jl. Rawa Selatan VI No. 15B, Jakarta</p>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.625206308847!2d106.85274307586788!3d-6.180892760565342!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f4518939fca7%3A0xfdf2b0e51dff8d73!2sPanca%20Usaha%20Indah.%20CV!5e0!3m2!1sid!2sid!4v1796286916407!5m2!1sid!2sid" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </section>
+
+        <section>
+            <h2>Formulir Aduan</h2>
+            <p>Silakan isi formulir di bawah ini untuk mengirimkan pertanyaan atau keluhan Anda.</p>
+            <form action="submit_form.php" method="post">
+                <label for="name">Nama:</label><br>
+                <input type="text" id="name" name="name" required><br><br>
+
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" name="email" required><br><br>
+
+                <label for="message">Pesan:</label><br>
+                <textarea id="message" name="message" rows="4" required></textarea><br><br>
+
+                <input type="submit" value="Kirim">
+                 <p>
+            <fieldset>
+                <legend>Produk Bermasalah</legend>
+                <input type="radio" id="ml" name="produk" value="ml">
+                <label for="ml">Diamond ML</label><br>
+                <input type="radio" id="pubg" name="produk" value="pubg">
+                <label for="pubg">UC PUBG</label><br>
+                <input type="radio" id="ff" name="produk" value="ff">
+                <label for="ff">Diamond FF</label><br>
+                <p>Email: <input type="email" name="email" required></p>
+            </fieldset>
+        </p>
+
+        <p>
+            <fieldset>
+                <legend>Jenis Aduan</legend>
+                <input type="checkbox" id="keluhan" name="jenis_aduan" value="keluhan">
+                <label for="keluhan">Keluhan</label><br>
+                <input type="checkbox" id="saran" name="jenis_aduan" value="saran">
+                <label for="saran">Saran</label><br>
+                <input type="checkbox" id="pertanyaan" name="jenis_aduan" value="pertanyaan">
+                <label for="pertanyaan">Pertanyaan</label><br>
+            </fieldset>
+        </p>
+
+        <p>
+            <fieldset>
+                <legend>Prioritas</legend>
+                <select name="prioritas" required>
+                    <option value="">Pilih prioritas</option>
+                    <option value="rendah">Rendah</option>
+                    <option value="sedang">Sedang</option>
+                    <option value="tinggi">Tinggi</option>
+                </select>
+            </fieldset>    
+        </P>
+            </form>
+
+       
+
+               </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Top Up Diamond Termurah. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
